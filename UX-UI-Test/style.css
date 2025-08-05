@@ -1,0 +1,225 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f5;
+}
+
+#temple.templeall {
+    max-width: 100vw;
+    margin: 0 auto;
+    padding: 20px;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUNENrijenpK_Vuxd_YQcdZZfZxq9WZTemSA&s');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+}
+
+#temple.templeall::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.9);
+    z-index: 1;
+}
+
+#temple.templeall > * {
+    position: relative;
+    z-index: 2;
+}
+
+.temple-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8B4513;
+}
+
+.temple-header h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.temple-header p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.controls {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.controls button {
+    background: #8B4513;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.controls button:hover {
+    background: #A0522D;
+}
+
+.controls button.active {
+    background: #654321;
+}
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.temple-gallery {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 200%;
+}
+
+.temple-gallery.columns-2 {
+    width: 300%;
+}
+
+.temple-gallery.columns-3 {
+    width: 200%;
+}
+
+.temple-gallery.columns-4 {
+    width: 150%;
+}
+
+.imagewatthai2 {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    flex: 0 0 16.666%;
+    margin-right: 20px;
+    height: 300px;
+    position: relative;
+    background-size: 300px 300px;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagewatthai2:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.imagewatthai2::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    transition: background 0.3s ease;
+}
+
+.imagewatthai2:hover::before {
+    background: rgba(0, 0, 0, 0.2);
+}
+
+.temple-info {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.temple-info h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+    margin: 0;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.dot.active, .dot:hover {
+    background: #8B4513;
+}
+
+@media (max-width: 768px) {
+    .temple-gallery.columns-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .temple-gallery.columns-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .temple-header h1 {
+        font-size: 2rem;
+    }
+    
+    .controls {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .controls button {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .temple-gallery {
+        grid-template-columns: 1fr !important;
+    }
+    
+    #temple.templeall {
+        padding: 10px;
+    }
+    
+    .temple-header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .temple-header p {
+        font-size: 1rem;
+    }
+}

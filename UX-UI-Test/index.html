@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temple Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="temple" class="templeall">
+        <div class="temple-header">
+            <h1>TEMPLE BY REGION</h1>
+            <p>ค้นหาข้อมูลวัดตามภูมิภาค</p>
+        </div>
+        
+        <div class="controls">
+            <button id="autoPlayBtn" onclick="toggleAutoPlay()">Auto Play: ON</button>
+            <button onclick="setColumns(2)">2 คอลัมภ์</button>
+            <button onclick="setColumns(3)" class="active">3 คอลัมภ์</button>
+            <button onclick="setColumns(4)">4 คอลัมภ์</button>
+        </div>
+
+        <div class="gallery-container">
+            <div class="temple-gallery" id="templeGallery">
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://s.isanook.com/ho/0/ud/25/129613/ww_1.jpg?ip/crop/w670h402/q80/jpg');">
+                <div class="temple-info">
+                    <h3>ภาคเหนือ</h3>
+                </div>
+            </div>
+            
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://static.asnbroker.co.th/img_campaignNews/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%8A%E0%B8%99%E0%B8%B0%E0%B8%AA%E0%B8%87%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%A7%E0%B8%A3%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%AB%E0%B8%B2%E0%B8%A3.webp');">
+                <div class="temple-info">
+                    <h3>ภาคกลาง</h3>
+                </div>
+            </div>
+            
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://www.agoda.com/wp-content/uploads/2024/07/Wat-Benjamabophit.jpg');">
+                <div class="temple-info">
+                    <h3>ภาคตะวันออก<br>เฉียงเหนือ</h3>
+                </div>
+            </div>
+            
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://mushroomtravelpage.b-cdn.net/wp-content/uploads/2020/08/wat-phra-kaew-canva-1024x683.png');">
+                <div class="temple-info">
+                    <h3>ภาคตะวันตก</h3>
+                </div>
+            </div>
+            
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://static.cdntap.com/tap-assets-prod/wp-content/uploads/sites/25/2021/11/5-temples-that-are-landmarks-of-Thailand-w.jpg?width=700&quality=80');">
+                <div class="temple-info">
+                    <h3>ภาคใต้</h3>
+                </div>
+            </div>
+            
+            <div id="imagewatthai" class="imagewatthai2" style="background-image: url('https://www.prachachat.net/wp-content/uploads/2025/03/Cover-photo-78-728x485.jpg');">
+                <div class="temple-info">
+                    <h3>ภาคตะวันออก</h3>
+                </div>
+            </div>
+        </div>
+        </div>
+        
+        <div class="pagination">
+            <div class="dot active" onclick="currentSlide(1)"></div>
+            <div class="dot" onclick="currentSlide(2)"></div>
+            <div class="dot" onclick="currentSlide(3)"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
